@@ -235,7 +235,7 @@ body {
 
 /* Expansión Internacional Section */
 .chile-expansion {
-    padding: 0 0 6rem 0;
+    padding: 0 0 7rem 0;
     background: var(--white);
     position: relative;
     z-index: 2;
@@ -243,14 +243,14 @@ body {
 
 .expansion-card {
     background: var(--white);
-    border-radius: 15px;
-    box-shadow: 0 5px 25px var(--shadow);
-    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px var(--shadow);
+    padding: 3.5rem;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 3rem;
-    border-left: 5px solid var(--primary-green);
+    border-left: 8px solid var(--primary-green);
     transition: transform var(--transition-normal), box-shadow var(--transition-normal);
 }
 
@@ -261,6 +261,12 @@ body {
 
 .expansion-content {
     flex: 1;
+}
+
+.expansion-lead {
+    color: var(--dark-gray);
+    font-size: 1.2rem;
+    line-height: 1.75;
 }
 
 .expansion-header {
@@ -288,34 +294,67 @@ body {
 
 .expansion-content h3 {
     color: var(--dark-gray);
-    font-size: 1.8rem;
-    margin-bottom: 0.5rem;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
     font-weight: 700;
 }
 
 .expansion-content p {
     color: var(--medium-gray);
-    font-size: 1.1rem;
-    margin: 0;
+    font-size: 1.08rem;
+    margin: 0 0 1rem 0;
     line-height: 1.6;
+}
+
+.expansion-content p:last-of-type {
+    margin-bottom: 0;
+}
+
+.expansion-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(240px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.75rem;
+}
+
+.expansion-highlight-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    background: rgba(45, 125, 50, 0.06);
+    border: 1px solid rgba(45, 125, 50, 0.15);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+}
+
+.expansion-highlight-item i {
+    color: var(--primary-green);
+    margin-top: 0.2rem;
+}
+
+.expansion-highlight-item span {
+    color: var(--dark-gray);
+    line-height: 1.45;
 }
 
 .expansion-action {
     flex-shrink: 0;
+    align-self: center;
 }
 
 .expansion-btn {
     background: var(--primary-green);
     color: var(--white);
-    padding: 1rem 2rem;
+    padding: 1.1rem 2.3rem;
     border-radius: 50px;
     text-decoration: none;
     font-weight: 600;
-    font-size: 1rem;
+    font-size: 1.03rem;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
     transition: all var(--transition-normal);
+    white-space: nowrap;
 }
 
 .expansion-btn:hover {
@@ -342,6 +381,15 @@ body {
 
     .expansion-header {
         justify-content: center;
+    }
+
+    .expansion-content h3 {
+        font-size: 1.9rem;
+    }
+
+    .expansion-highlights {
+        grid-template-columns: 1fr;
+        text-align: left;
     }
 }
 
@@ -1474,6 +1522,42 @@ body {
     font-size: 0.9rem;
 }
 
+.chile-professionals-block {
+    margin-top: 3.5rem;
+    padding: 2rem;
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(45, 125, 50, 0.08), rgba(27, 94, 32, 0.03));
+    border: 1px solid rgba(45, 125, 50, 0.2);
+}
+
+.chile-professionals-title {
+    text-align: center;
+}
+
+.chile-professionals-title h3 {
+    color: var(--primary-green);
+    font-size: 1.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.chile-professionals-title p {
+    color: var(--medium-gray);
+    font-size: 1.05rem;
+}
+
+.chile-professionals-grid {
+    margin-top: 2rem;
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+}
+
+.chile-card {
+    border: 2px solid rgba(45, 125, 50, 0.2);
+}
+
+.chile-card .professional-image {
+    background: linear-gradient(135deg, #2d7d32, #1b5e20);
+}
+
 /* Professional Modals */
 .professional-modal {
     display: none;
@@ -1647,6 +1731,18 @@ body {
     .professionals-grid {
         grid-template-columns: 1fr 1fr;
         gap: 1rem;
+    }
+
+    .chile-professionals-block {
+        padding: 1.5rem;
+    }
+
+    .chile-professionals-title h3 {
+        font-size: 1.5rem;
+    }
+
+    .chile-professionals-grid {
+        grid-template-columns: 1fr;
     }
 }
 
