@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Página principal -->
+    <url>
+        <loc>https://malalsas.com/</loc>
+        <lastmod>2026-03-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://malalsas.com/src/img/malalsas.webp</image:loc>
+            <image:title>MalalSAS - Seguridad Integral</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Página de servicios -->
+    <url>
+        <loc>https://malalsas.com/servicios.html</loc>
+        <lastmod>2026-03-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://malalsas.com/src/img/servicios.webp</image:loc>
+            <image:title>Servicios MalalSAS</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Página de contacto -->
+    <url>
+        <loc>https://malalsas.com/contacto.html</loc>
+        <lastmod>2026-03-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+</urlset>
